@@ -1,2 +1,2 @@
 # LightMotion
-LightMOtion = FREE EDITOR VIDEO
+LightMotion = FREE EDITOR VIDEO
